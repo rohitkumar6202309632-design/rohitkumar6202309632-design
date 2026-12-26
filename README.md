@@ -6,6 +6,6 @@
   <img src="https://img.shields.io/badge/📊%20Data%20Science-28A745?style=for-the-badge" alt="Data Science" />
   <img src="https://img.shields.io/badge/🧠%20Deep%20Learning-FF6B00?style=for-the-badge" alt="Deep Learning" />
   <img src="https://img.shields.io/badge/⚡%20Generative%20AI-FF1493?style=for-the-badge" alt="Generative AI" />
-  <img src="https://img.shields.io/badge/🔬%20Intelligent%20Systems-F5F5F5?style=for-the-badge" alt="Intelligent Systems" />
+  <img src="https://img.shields.io/badge/🔬%20Intelligent%20Systems-00CED1?style=for-the-badge" alt="Intelligent Systems" />
 
 </div>
